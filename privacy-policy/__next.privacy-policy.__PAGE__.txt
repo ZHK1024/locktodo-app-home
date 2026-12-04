@@ -1,0 +1,157 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/0g6cz5rib_y-y.js"
+3:"/_next/static/chunks/3chjwsvjs9ufu.js"
+4:"/_next/static/chunks/1jv0k7stcwokz.js"
+5:"/_next/static/chunks/3rbd8-gdil21c.js"
+6:I[8178,["$2","$3","$4","$5"],"default"]
+7:I[55090,["$2","$3","$4","$5"],"default"]
+8:"/_next/static/chunks/2fk_szrbuh-p_.js"
+9:I[78848,["$2","$3","$4","$5","$8"],""]
+a:I[48358,["$2","$3","$4","$5"],"default"]
+b:I[43413,["$2","$3","$4","$5"],"default"]
+16:"ViewportBoundary"
+17:I[83656,["$2","$3","$4","$5"],"$16"]
+18:"MetadataBoundary"
+19:I[83656,["$2","$3","$4","$5"],"$18"]
+1a:"$Sreact.suspense"
+:HL["/_next/static/chunks/3_p3h5cpz6v14.css","style"]
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"px-4 pb-8 pt-8 md:px-6 md:pt-12","children":["$","div",null,{"className":"mx-auto max-w-375","children":[["$","nav",null,{"className":"mb-8 flex items-center gap-2 text-sm text-body","children":[["$","a",null,{"href":"/","className":"-ml-2 p-2 transition-colors hover:text-heading","children":["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","className":"h-4 w-4","children":["$undefined",[["$","path","0",{"d":"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z","children":[]}],["$","polyline","1",{"points":"9 22 9 12 15 12 15 22","children":[]}]]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}]}],[["$","div","Privacy Policy",{"className":"flex items-center gap-2","children":[["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","className":"h-4 w-4 text-gray-400 dark:text-white/20","children":["$undefined",[["$","polyline","0",{"points":"9 18 15 12 9 6","children":[]}]]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],["$","span",null,{"className":"font-semibold text-heading","children":"Privacy Policy"}]]}]]]}],"$L12"]}]}],["$L13"],"$L14"]}],"p":"$@15","v":null,"s":"$d"}}]]
+e:[["children",{"s":"privacy-policy","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3_p3h5cpz6v14.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/0g6cz5rib_y-y.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/3chjwsvjs9ufu.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1jv0k7stcwokz.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3rbd8-gdil21c.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){\n  var t=localStorage.getItem('theme')||'system';\n  var r=document.documentElement;\n  r.classList.remove('light','dark');\n  if(t==='system'){\n    r.classList.add(window.matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');\n  }else{\n    r.classList.add(t);\n  }\n  if(!localStorage.getItem('theme'))localStorage.setItem('theme','system');\n})();"}}]}],["$","body",null,{"className":"bg-gray-50 text-gray-900 dark:bg-[#060606] dark:text-white","children":[["$","div",null,{"className":"mx-auto max-w-375","children":[["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","main",null,{"className":"flex min-h-[calc(100vh-320px)] flex-col items-center justify-center px-4 py-16 text-center","children":[["$","p",null,{"className":"mb-4 text-sm font-semibold uppercase tracking-widest text-violet-500","children":"404 — Page not found"}],["$","h1",null,{"className":"mb-5 text-5xl font-black tracking-tight text-gray-900 sm:text-6xl dark:text-white","children":"Oops, wrong turn."}],["$","p",null,{"className":"mb-10 max-w-sm text-base leading-relaxed text-gray-500 dark:text-white/45","children":"This page doesn't exist or the link is broken. Double-check the URL or head back home."}],["$","$L9",null,{"href":"/","className":"inline-flex items-center gap-2.5 rounded-xl bg-violet-600 px-6 py-3 text-sm font-semibold text-white transition-all duration-200 hover:bg-violet-700 hover:shadow-lg active:scale-95","children":[["$","svg",null,{"stroke":"currentColor","fill":"none","strokeWidth":"2","viewBox":"0 0 24 24","strokeLinecap":"round","strokeLinejoin":"round","className":"h-4 w-4","children":["$undefined",[["$","line","0",{"x1":"19","y1":"12","x2":"5","y2":"12","children":[]}],["$","polyline","1",{"points":"12 19 5 12 12 5","children":[]}]]],"style":{},"height":"1em","width":"1em","xmlns":"http://www.w3.org/2000/svg"}],"Back to home"]}]]}],[]]}],["$","$La",null,{"name":"LockTodo","logo":"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/ef/66/44ef663d-c7fb-0f80-b99a-62ade4ce4eb2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"}]]}],["$","$Lb",null,{}]]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f9fafb","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#060606","media":"(prefers-color-scheme: dark)"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Privacy Policy — LockTodo"}],["$","meta","1",{"name":"description","content":"How LockTodo uses Apple Reminders and handles your data."}],["$","meta","2",{"name":"keywords","content":"iPhone lock screen,Apple Reminders,Apple Shortcuts,to-do wallpaper"}],["$","link","3",{"rel":"canonical","href":"https://locktodo.com/"}],["$","meta","4",{"property":"og:title","content":"LockTodo – Put Your To-Do List on the iPhone Lock Screen"}],["$","meta","5",{"property":"og:description","content":"LockTodo turns Apple Reminders into a lock screen wallpaper, so your most important tasks are visible every time you wake your iPhone."}],["$","meta","6",{"property":"og:url","content":"https://locktodo.com/"}],["$","meta","7",{"property":"og:site_name","content":"LockTodo"}],["$","meta","8",{"property":"og:image","content":"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/ef/66/44ef663d-c7fb-0f80-b99a-62ade4ce4eb2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"}],"$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$d"}},"a":"$@26","u":"$@27","b":"SCAToP9DkXX7np3BLas7I"}
+28:"/_next/static/chunks/2jeu739ilg8wt.js"
+29:I[69392,["$2","$3","$4","$5","$28"],"default"]
+2c:I[83656,["$2","$3","$4","$5"],"OutletBoundary"]
+2e:I[36511,["$2","$3","$4","$5"],"IconMark"]
+2a:T1023,<p><strong>The short version:</strong> Lock Screen Todo does not collect, store, or upload any of your personal data. Your privacy is our top priority.</p>
+<h2 id="1-overview">1. Overview</h2><p>Welcome to Lock Screen Todo! This Privacy Policy explains how we handle your information.</p>
+<p>Lock Screen Todo is a productivity app that displays your to-do items as a live wallpaper on your lock screen. It reads your system reminders and uses Shortcuts to generate a personalized lock screen wallpaper, letting you stay on top of your tasks without ever unlocking your device. We are committed to protecting your privacy and have implemented the highest level of data protection.</p>
+<h2 id="2-permissions">2. Permissions</h2><p>Lock Screen Todo only requests the following permission, and only after you have explicitly granted access:</p>
+<ul>
+<li><strong>Reminders:</strong> Used to read your system reminders in order to generate lock screen wallpaper content. The app will never modify, delete, or upload your reminder data.</li>
+</ul>
+<p>We <strong>do not request</strong> sensitive permissions unrelated to core functionality, such as location, camera, microphone, or contacts.</p>
+<h2 id="3-information-we-don-t-collect">3. Information We Don't Collect</h2><p>Lock Screen Todo <strong>does not collect, store, or transmit</strong> any of the following types of data to our servers:</p>
+<ul>
+<li>Personal identification information (e.g., name, email address, phone number)</li>
+<li>Device information (e.g., device model, operating system version)</li>
+<li>Location data</li>
+<li>Usage statistics or analytics data</li>
+<li>Crash reports or diagnostic data</li>
+<li>Your reminder content, wallpaper configurations, or any user-generated content</li>
+</ul>
+<h2 id="4-data-storage">4. Data Storage</h2><p>All data generated while using Lock Screen Todo, including but not limited to:</p>
+<ul>
+<li>Wallpaper template configurations and scene settings</li>
+<li>App preferences</li>
+<li>Any other user-generated content</li>
+</ul>
+<p>This data is <strong>stored locally on your device only</strong> and will never be uploaded to our servers or any third-party servers.</p>
+<h2 id="5-data-deletion">5. Data Deletion</h2><p>When you uninstall Lock Screen Todo, all locally stored data will be completely removed, leaving no trace on your device.</p>
+<h2 id="6-third-party-services">6. Third-Party Services</h2><p>Lock Screen Todo <strong>does not use any third-party analytics, advertising services, or other SDKs</strong> that could collect user data. All frameworks used by the app are provided by Apple (EventKit, SwiftData, StoreKit, AppIntents, etc.).</p>
+<h2 id="7-network-access">7. Network Access</h2><p>Lock Screen Todo may request network access, but only for the following purposes:</p>
+<ul>
+<li><strong>Content Delivery:</strong> Downloading and loading tutorials, help documentation, or updated configuration data</li>
+<li><strong>Purchase Verification:</strong> Verifying your purchase receipts via Apple StoreKit</li>
+</ul>
+<p>Rest assured, we will <strong>never upload your personal data, reminder content, or wallpaper configurations</strong> to our servers or any third-party servers.</p>
+<h2 id="8-children-s-privacy">8. Children's Privacy</h2><p>We do not knowingly collect any information from children under 13. In fact, we do not collect personal information from users of any age.</p>
+<h2 id="9-changes-to-this-policy">9. Changes to This Policy</h2><p>We may update this Privacy Policy from time to time. Any changes will be posted on this page with a revised &quot;Last Updated&quot; date. We recommend checking back periodically for the latest information.</p>
+<h2 id="10-your-rights">10. Your Rights</h2><p>Since we do not collect any data, there is no server-side data for you to access, modify, or delete. You have full control over all data stored on your device.</p>
+<h2 id="11-contact-us">11. Contact Us</h2><p>If you have any questions or feedback about this Privacy Policy, feel free to reach out:</p>
+<p><strong>Email:</strong> <a href="mailto:support@locktodo.com">support@locktodo.com</a></p>
+2b:Td7c,**The short version:** Lock Screen Todo does not collect, store, or upload any of your personal data. Your privacy is our top priority.
+
+## 1. Overview
+
+Welcome to Lock Screen Todo! This Privacy Policy explains how we handle your information.
+
+Lock Screen Todo is a productivity app that displays your to-do items as a live wallpaper on your lock screen. It reads your system reminders and uses Shortcuts to generate a personalized lock screen wallpaper, letting you stay on top of your tasks without ever unlocking your device. We are committed to protecting your privacy and have implemented the highest level of data protection.
+
+## 2. Permissions
+
+Lock Screen Todo only requests the following permission, and only after you have explicitly granted access:
+
+- **Reminders:** Used to read your system reminders in order to generate lock screen wallpaper content. The app will never modify, delete, or upload your reminder data.
+
+We **do not request** sensitive permissions unrelated to core functionality, such as location, camera, microphone, or contacts.
+
+## 3. Information We Don't Collect
+
+Lock Screen Todo **does not collect, store, or transmit** any of the following types of data to our servers:
+
+- Personal identification information (e.g., name, email address, phone number)
+- Device information (e.g., device model, operating system version)
+- Location data
+- Usage statistics or analytics data
+- Crash reports or diagnostic data
+- Your reminder content, wallpaper configurations, or any user-generated content
+
+## 4. Data Storage
+
+All data generated while using Lock Screen Todo, including but not limited to:
+
+- Wallpaper template configurations and scene settings
+- App preferences
+- Any other user-generated content
+
+This data is **stored locally on your device only** and will never be uploaded to our servers or any third-party servers.
+
+## 5. Data Deletion
+
+When you uninstall Lock Screen Todo, all locally stored data will be completely removed, leaving no trace on your device.
+
+## 6. Third-Party Services
+
+Lock Screen Todo **does not use any third-party analytics, advertising services, or other SDKs** that could collect user data. All frameworks used by the app are provided by Apple (EventKit, SwiftData, StoreKit, AppIntents, etc.).
+
+## 7. Network Access
+
+Lock Screen Todo may request network access, but only for the following purposes:
+
+- **Content Delivery:** Downloading and loading tutorials, help documentation, or updated configuration data
+- **Purchase Verification:** Verifying your purchase receipts via Apple StoreKit
+
+Rest assured, we will **never upload your personal data, reminder content, or wallpaper configurations** to our servers or any third-party servers.
+
+## 8. Children's Privacy
+
+We do not knowingly collect any information from children under 13. In fact, we do not collect personal information from users of any age.
+
+## 9. Changes to This Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with a revised "Last Updated" date. We recommend checking back periodically for the latest information.
+
+## 10. Your Rights
+
+Since we do not collect any data, there is no server-side data for you to access, modify, or delete. You have full control over all data stored on your device.
+
+## 11. Contact Us
+
+If you have any questions or feedback about this Privacy Policy, feel free to reach out:
+
+**Email:** [support@locktodo.com](mailto:support@locktodo.com)
+12:["$","$L29",null,{"htmlContent":"$2a","rawContent":"$2b","title":"Privacy Policy","lastUpdated":"April 30, 2026"}]
+13:["$","script","script-0",{"src":"/_next/static/chunks/2jeu739ilg8wt.js","async":true}]
+14:["$","$L2c",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+1b:["$","meta","9",{"property":"og:image:width","content":"512"}]
+1c:["$","meta","10",{"property":"og:image:height","content":"512"}]
+1d:["$","meta","11",{"property":"og:type","content":"website"}]
+1e:["$","meta","12",{"name":"twitter:card","content":"summary"}]
+1f:["$","meta","13",{"name":"twitter:title","content":"LockTodo – Put Your To-Do List on the iPhone Lock Screen"}]
+20:["$","meta","14",{"name":"twitter:description","content":"LockTodo turns Apple Reminders into a lock screen wallpaper, so your most important tasks are visible every time you wake your iPhone."}]
+21:["$","meta","15",{"name":"twitter:image","content":"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/ef/66/44ef663d-c7fb-0f80-b99a-62ade4ce4eb2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"}]
+22:["$","link","16",{"rel":"icon","href":"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/ef/66/44ef663d-c7fb-0f80-b99a-62ade4ce4eb2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"}]
+23:["$","link","17",{"rel":"apple-touch-icon","href":"https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/44/ef/66/44ef663d-c7fb-0f80-b99a-62ade4ce4eb2/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"}]
+24:["$","$L2e","18",{}]
+d:300
+2d:null
+27:true
+d:C
+26:0
+f:"$undefined"
+c:"$undefined"
+25:"$undefined"
+15:"$undefined"
